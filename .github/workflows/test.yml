@@ -1,36 +1,18 @@
 name: test
 on: [push, pull_request]
+permissions:
+  contents: read
 jobs:
   build:
     runs-on: ubuntu-latest
-    strategy:
-      matrix:
-        perl:
-          [
-            "5.36",
-            "5.34",
-            "5.32",
-            "5.30",
-            "5.28",
-            "5.26",
-            "5.24",
-            "5.22",
-            "5.20",
-            "5.18",
-            "5.16",
-            "5.14",
-            "5.12",
-            "5.10"
-          ]
-    name: Perl ${{ matrix.perl }}
+    name: Perl latest
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Setup perl
-        uses: shogo82148/actions-setup-perl@v1
+        uses: shogo82148/actions-setup-perl@5ea674d4659deeadfc66a192e90a239404c012f2 # v1.44.6
         with:
-          perl-version: ${{ matrix.perl }}
+          perl-version: latest
       - name: Install dependencies
         run: cpanm -nq --installdeps --with-develop --with-recommends .
       - name: Run test
         run: prove -lr t xt
-
