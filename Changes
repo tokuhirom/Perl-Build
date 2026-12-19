@@ -1,6 +1,8 @@
 Revision history for Perl extension Perl-Build
 
 {{$NEXT}}
+    - Require Perl 5.24 or later (the Perl toolchain minimum).
+    - CI: test on Perl 5.44, 5.42 and 5.24.
     - CI: test on Linux with the two maintained Perl series (5.44, 5.42), pin GitHub Actions by commit SHA, and add Dependabot for Actions
 
 1.34 2023-05-16T12:48:45Z
