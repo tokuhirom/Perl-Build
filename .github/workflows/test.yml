@@ -5,13 +5,17 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    name: Perl latest
+    strategy:
+      matrix:
+        # The two most recent stable release series, which perl5-porters maintain (see perlpolicy).
+        perl: ["5.44", "5.42"]
+    name: Perl ${{ matrix.perl }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Setup perl
         uses: shogo82148/actions-setup-perl@5ea674d4659deeadfc66a192e90a239404c012f2 # v1.44.6
         with:
-          perl-version: latest
+          perl-version: ${{ matrix.perl }}
       - name: Install dependencies
         run: cpanm -nq --installdeps --with-develop --with-recommends .
       - name: Run test
