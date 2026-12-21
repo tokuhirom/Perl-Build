@@ -2,6 +2,7 @@ Revision history for Perl extension Perl-Build
 
 {{$NEXT}}
     - CI: test on Linux with the two maintained Perl series (5.44, 5.42), pin GitHub Actions by commit SHA, and add Dependabot for Actions
+    - plenv-install: fix the help: drop the -v/--verbose option, which was never implemented; show that installing from a tarball needs --as; -j sets parallel jobs, not a Configure option
 
 1.34 2023-05-16T12:48:45Z
     - Fix document (bes-internal #104)
