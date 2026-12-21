@@ -2,16 +2,16 @@
 #
 # Summary: Install a Perl version using the perl-build plugin
 #
-# Usage: plenv install [-v|--verbose] <version>
-#        plenv install [-v|--verbose] /path/to/definition
+# Usage: plenv install <version>
+#        plenv install /path/to/perl-<version>.tar.gz --as=<NAME>
 #        plenv install -l|--list
 #
 #   -l/--list        List all available versions
-#   -v/--verbose     Verbose mode: print compilation status to stdout
-#   --as=<NAME>      Install the definition as <NAME>
+#   --as=<NAME>      Install as <NAME> (required for a tarball path or URL)
 #   --test           Run test cases
 #   --noman          Skip installation of manpages
-#   -D, -A, -U, -j   perl configure options via perl-build
+#   -D, -A, -U       perl configure options via perl-build
+#   -j/--jobs=<N>    Parallel building and testing
 #   --version        show perl-build plugin version
 #
 # Example:
