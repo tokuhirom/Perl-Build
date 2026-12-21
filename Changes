@@ -1,6 +1,8 @@
 Revision history for Perl extension Perl-Build
 
 {{$NEXT}}
+    - Require Perl 5.24 or later (the Perl toolchain minimum).
+    - CI: test on Perl 5.44, 5.42 and 5.24.
     - CI: test on Linux with the two maintained Perl series (5.44, 5.42), pin GitHub Actions by commit SHA, and add Dependabot for Actions
     - plenv-install: fix the help: drop the -v/--verbose option, which was never implemented; show that installing from a tarball needs --as; -j sets parallel jobs, not a Configure option
 

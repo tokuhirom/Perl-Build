@@ -8,7 +8,7 @@ jobs:
     strategy:
       matrix:
         # The two most recent stable release series, which perl5-porters maintain (see perlpolicy).
-        perl: ["5.44", "5.42"]
+        perl: ["5.44", "5.42", "5.24"]
     name: Perl ${{ matrix.perl }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

@@ -51,7 +51,7 @@
             "HTTP::Tinyish" : "0.17",
             "JSON::PP" : "0",
             "Pod::Usage" : "1.63",
-            "perl" : "5.008001"
+            "perl" : "5.024"
          }
       },
       "test" : {
